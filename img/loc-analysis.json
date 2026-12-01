@@ -1,6 +1,6 @@
 {
   "owner": "Zerius7733",
-  "generated_at_sgt": "2026-11-30T15:50:58.404376+08:00",
+  "generated_at_sgt": "2026-12-01T23:45:28.485861+08:00",
   "repository_scope": "owner,collaborator,organization_member",
   "source": "GitHub REST commit file statistics",
   "windows": {
@@ -58,22 +58,22 @@
     },
     "90": {
       "window_days": 90,
-      "commit_count": 209,
-      "active_days": 36,
-      "additions": 1590464,
-      "deletions": 140388,
-      "lines_changed": 1730852,
-      "lines_changed_per_day": 19232,
-      "typical_commit_additions": 57,
+      "commit_count": 187,
+      "active_days": 35,
+      "additions": 1585263,
+      "deletions": 137534,
+      "lines_changed": 1722797,
+      "lines_changed_per_day": 19142,
+      "typical_commit_additions": 58,
       "typical_commit_deletions": 5,
       "languages": [
         {
           "name": "JSON",
-          "lines": 1255009
+          "lines": 1254697
         },
         {
           "name": "Python",
-          "lines": 393679
+          "lines": 386163
         },
         {
           "name": "HTML",
@@ -91,11 +91,11 @@
       "repositories": [
         {
           "name": "Private repositories",
-          "lines": 1713849
+          "lines": 1713732
         },
         {
           "name": "Zerius7733/Zerius7733",
-          "lines": 16724
+          "lines": 8786
         },
         {
           "name": "Zerius7733/Email-Generator-Extension",
@@ -109,12 +109,12 @@
     },
     "180": {
       "window_days": 180,
-      "commit_count": 888,
-      "active_days": 93,
-      "additions": 2146736,
-      "deletions": 287594,
-      "lines_changed": 2434330,
-      "lines_changed_per_day": 13524,
+      "commit_count": 878,
+      "active_days": 92,
+      "additions": 2144458,
+      "deletions": 285493,
+      "lines_changed": 2429951,
+      "lines_changed_per_day": 13500,
       "typical_commit_additions": 86,
       "typical_commit_deletions": 11,
       "languages": [
@@ -124,11 +124,11 @@
         },
         {
           "name": "Python",
-          "lines": 471920
+          "lines": 471799
         },
         {
           "name": "TypeScript",
-          "lines": 264756
+          "lines": 260498
         },
         {
           "name": "C",
@@ -142,7 +142,7 @@
       "repositories": [
         {
           "name": "Private repositories",
-          "lines": 2359431
+          "lines": 2355052
         },
         {
           "name": "Zerius7733/tictac-techjam",
