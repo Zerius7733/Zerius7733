@@ -1,6 +1,6 @@
 {
   "owner": "Zerius7733",
-  "generated_at_sgt": "2026-12-01T23:45:28.485861+08:00",
+  "generated_at_sgt": "2026-12-03T05:18:39.590406+08:00",
   "repository_scope": "owner,collaborator,organization_member",
   "source": "GitHub REST commit file statistics",
   "windows": {
@@ -58,22 +58,22 @@
     },
     "90": {
       "window_days": 90,
-      "commit_count": 187,
-      "active_days": 35,
-      "additions": 1585263,
-      "deletions": 137534,
-      "lines_changed": 1722797,
-      "lines_changed_per_day": 19142,
-      "typical_commit_additions": 58,
-      "typical_commit_deletions": 5,
+      "commit_count": 165,
+      "active_days": 33,
+      "additions": 1566992,
+      "deletions": 133154,
+      "lines_changed": 1700146,
+      "lines_changed_per_day": 18891,
+      "typical_commit_additions": 51,
+      "typical_commit_deletions": 4,
       "languages": [
         {
           "name": "JSON",
-          "lines": 1254697
+          "lines": 1254314
         },
         {
           "name": "Python",
-          "lines": 386163
+          "lines": 369453
         },
         {
           "name": "HTML",
@@ -85,21 +85,21 @@
         },
         {
           "name": "JavaScript",
-          "lines": 11559
+          "lines": 11035
         }
       ],
       "repositories": [
         {
           "name": "Private repositories",
-          "lines": 1713732
-        },
-        {
-          "name": "Zerius7733/Zerius7733",
-          "lines": 8786
+          "lines": 1699862
         },
         {
           "name": "Zerius7733/Email-Generator-Extension",
           "lines": 279
+        },
+        {
+          "name": "Zerius7733/Zerius7733",
+          "lines": 5
         },
         {
           "name": "Zerius7733/ntu-sc2005-xv6",
@@ -109,14 +109,14 @@
     },
     "180": {
       "window_days": 180,
-      "commit_count": 878,
-      "active_days": 92,
-      "additions": 2144458,
-      "deletions": 285493,
-      "lines_changed": 2429951,
-      "lines_changed_per_day": 13500,
+      "commit_count": 868,
+      "active_days": 91,
+      "additions": 2141931,
+      "deletions": 284471,
+      "lines_changed": 2426402,
+      "lines_changed_per_day": 13480,
       "typical_commit_additions": 86,
-      "typical_commit_deletions": 11,
+      "typical_commit_deletions": 10,
       "languages": [
         {
           "name": "JSON",
@@ -124,11 +124,11 @@
         },
         {
           "name": "Python",
-          "lines": 471799
+          "lines": 471748
         },
         {
           "name": "TypeScript",
-          "lines": 260498
+          "lines": 257000
         },
         {
           "name": "C",
@@ -142,7 +142,7 @@
       "repositories": [
         {
           "name": "Private repositories",
-          "lines": 2355052
+          "lines": 2351503
         },
         {
           "name": "Zerius7733/tictac-techjam",
@@ -164,13 +164,13 @@
     },
     "365": {
       "window_days": 365,
-      "commit_count": 1332,
-      "active_days": 157,
-      "additions": 2718583,
-      "deletions": 545861,
-      "lines_changed": 3264444,
+      "commit_count": 1327,
+      "active_days": 156,
+      "additions": 2718536,
+      "deletions": 545848,
+      "lines_changed": 3264384,
       "lines_changed_per_day": 8944,
-      "typical_commit_additions": 81,
+      "typical_commit_additions": 82,
       "typical_commit_deletions": 13,
       "languages": [
         {
@@ -179,7 +179,7 @@
         },
         {
           "name": "Python",
-          "lines": 542091
+          "lines": 542031
         },
         {
           "name": "TypeScript",

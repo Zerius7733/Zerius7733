@@ -1,9 +1,9 @@
 {
   "owner": "Zerius7733",
-  "generated_at_sgt": "2026-12-01T23:45:04.834825+08:00",
+  "generated_at_sgt": "2026-12-03T05:18:22.933306+08:00",
   "window_days": 90,
-  "coded_days": 77,
-  "coded_days_percent": 85.6,
-  "total_contributions": 272,
+  "coded_days": 76,
+  "coded_days_percent": 84.4,
+  "total_contributions": 240,
   "csv_file": "coding-days-90d.csv"
 }
