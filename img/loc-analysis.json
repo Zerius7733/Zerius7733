@@ -1,6 +1,6 @@
 {
   "owner": "Zerius7733",
-  "generated_at_sgt": "2026-12-03T05:18:39.590406+08:00",
+  "generated_at_sgt": "2026-12-04T08:52:22.733476+08:00",
   "repository_scope": "owner,collaborator,organization_member",
   "source": "GitHub REST commit file statistics",
   "windows": {
@@ -58,44 +58,44 @@
     },
     "90": {
       "window_days": 90,
-      "commit_count": 165,
-      "active_days": 33,
-      "additions": 1566992,
-      "deletions": 133154,
-      "lines_changed": 1700146,
-      "lines_changed_per_day": 18891,
-      "typical_commit_additions": 51,
-      "typical_commit_deletions": 4,
+      "commit_count": 138,
+      "active_days": 32,
+      "additions": 1536547,
+      "deletions": 132616,
+      "lines_changed": 1669163,
+      "lines_changed_per_day": 18546,
+      "typical_commit_additions": 57,
+      "typical_commit_deletions": 3,
       "languages": [
         {
           "name": "JSON",
-          "lines": 1254314
+          "lines": 1241318
         },
         {
           "name": "Python",
-          "lines": 369453
+          "lines": 360168
         },
         {
           "name": "HTML",
-          "lines": 30324
+          "lines": 30259
         },
         {
           "name": "Jupyter Notebook",
           "lines": 18843
         },
         {
-          "name": "JavaScript",
-          "lines": 11035
+          "name": "Markdown",
+          "lines": 6052
         }
       ],
       "repositories": [
         {
           "name": "Private repositories",
-          "lines": 1699862
+          "lines": 1668880
         },
         {
           "name": "Zerius7733/Email-Generator-Extension",
-          "lines": 279
+          "lines": 278
         },
         {
           "name": "Zerius7733/Zerius7733",
