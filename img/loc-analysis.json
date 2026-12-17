@@ -1,6 +1,6 @@
 {
   "owner": "Zerius7733",
-  "generated_at_sgt": "2026-12-16T19:39:01.384412+08:00",
+  "generated_at_sgt": "2026-12-17T13:35:25.510568+08:00",
   "repository_scope": "owner,collaborator,organization_member",
   "source": "GitHub REST commit file statistics",
   "windows": {
@@ -32,13 +32,13 @@
     },
     "90": {
       "window_days": 90,
-      "commit_count": 100,
-      "active_days": 24,
-      "additions": 1531863,
-      "deletions": 132175,
-      "lines_changed": 1664038,
-      "lines_changed_per_day": 18489,
-      "typical_commit_additions": 90,
+      "commit_count": 98,
+      "active_days": 23,
+      "additions": 1531801,
+      "deletions": 132117,
+      "lines_changed": 1663918,
+      "lines_changed_per_day": 18488,
+      "typical_commit_additions": 94,
       "typical_commit_deletions": 2,
       "languages": [
         {
@@ -65,11 +65,11 @@
       "repositories": [
         {
           "name": "Private repositories",
-          "lines": 1663763
+          "lines": 1663756
         },
         {
           "name": "Zerius7733/Email-Generator-Extension",
-          "lines": 270
+          "lines": 157
         },
         {
           "name": "Zerius7733/Zerius7733",
