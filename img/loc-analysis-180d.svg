@@ -12,29 +12,29 @@
 <text x="36" y="105" fill="#8B949E" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14">By LOC Changed</text>
 <text x="436" y="84" fill="#F0F6FC" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" font-weight="700">Most Active Repositories</text>
 <text x="436" y="105" fill="#8B949E" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14">By LOC Changed</text>
-<path d="M 215.00 106.00 A 84 84 0 1 1 164.38 257.03 L 187.88 225.91 A 45 45 0 1 0 215.00 145.00 Z" fill="#2F81F7" stroke="#161B22" stroke-width="2" />
-<path d="M 164.38 257.03 A 84 84 0 0 1 138.98 154.27 L 174.27 170.86 A 45 45 0 0 0 187.88 225.91 Z" fill="#F78166" stroke="#161B22" stroke-width="2" />
-<path d="M 138.98 154.27 A 84 84 0 0 1 166.17 121.65 L 188.84 153.38 A 45 45 0 0 0 174.27 170.86 Z" fill="#2EA043" stroke="#161B22" stroke-width="2" />
-<path d="M 166.17 121.65 A 84 84 0 0 1 190.45 109.67 L 201.85 146.97 A 45 45 0 0 0 188.84 153.38 Z" fill="#F85149" stroke="#161B22" stroke-width="2" />
-<path d="M 190.45 109.67 A 84 84 0 0 1 215.00 106.00 L 215.00 145.00 A 45 45 0 0 0 201.85 146.97 Z" fill="#A371F7" stroke="#161B22" stroke-width="2" />
+<path d="M 215.00 106.00 A 84 84 0 1 1 163.84 256.62 L 187.59 225.69 A 45 45 0 1 0 215.00 145.00 Z" fill="#2F81F7" stroke="#161B22" stroke-width="2" />
+<path d="M 163.84 256.62 A 84 84 0 0 1 139.22 153.75 L 174.41 170.58 A 45 45 0 0 0 187.59 225.69 Z" fill="#F78166" stroke="#161B22" stroke-width="2" />
+<path d="M 139.22 153.75 A 84 84 0 0 1 166.08 121.71 L 188.79 153.42 A 45 45 0 0 0 174.41 170.58 Z" fill="#2EA043" stroke="#161B22" stroke-width="2" />
+<path d="M 166.08 121.71 A 84 84 0 0 1 190.40 109.68 L 201.82 146.97 A 45 45 0 0 0 188.79 153.42 Z" fill="#F85149" stroke="#161B22" stroke-width="2" />
+<path d="M 190.40 109.68 A 84 84 0 0 1 215.00 106.00 L 215.00 145.00 A 45 45 0 0 0 201.82 146.97 Z" fill="#A371F7" stroke="#161B22" stroke-width="2" />
 <circle cx="215" cy="190" r="45" fill="#161B22" />
-<path d="M 615.00 106.00 A 84 84 0 1 1 597.92 107.76 L 605.85 145.94 A 45 45 0 1 0 615.00 145.00 Z" fill="#2F81F7" stroke="#161B22" stroke-width="2" />
-<path d="M 597.92 107.76 A 84 84 0 0 1 606.11 106.47 L 610.24 145.25 A 45 45 0 0 0 605.85 145.94 Z" fill="#F78166" stroke="#161B22" stroke-width="2" />
-<path d="M 606.11 106.47 A 84 84 0 0 1 610.00 106.15 L 612.32 145.08 A 45 45 0 0 0 610.24 145.25 Z" fill="#2EA043" stroke="#161B22" stroke-width="2" />
-<path d="M 610.00 106.15 A 84 84 0 0 1 613.90 106.01 L 614.41 145.00 A 45 45 0 0 0 612.32 145.08 Z" fill="#F85149" stroke="#161B22" stroke-width="2" />
+<path d="M 615.00 106.00 A 84 84 0 1 1 597.88 107.76 L 605.83 145.94 A 45 45 0 1 0 615.00 145.00 Z" fill="#2F81F7" stroke="#161B22" stroke-width="2" />
+<path d="M 597.88 107.76 A 84 84 0 0 1 606.09 106.47 L 610.23 145.25 A 45 45 0 0 0 605.83 145.94 Z" fill="#F78166" stroke="#161B22" stroke-width="2" />
+<path d="M 606.09 106.47 A 84 84 0 0 1 609.99 106.15 L 612.32 145.08 A 45 45 0 0 0 610.23 145.25 Z" fill="#2EA043" stroke="#161B22" stroke-width="2" />
+<path d="M 609.99 106.15 A 84 84 0 0 1 613.90 106.01 L 614.41 145.00 A 45 45 0 0 0 612.32 145.08 Z" fill="#F85149" stroke="#161B22" stroke-width="2" />
 <path d="M 613.90 106.01 A 84 84 0 0 1 615.00 106.00 L 615.00 145.00 A 45 45 0 0 0 614.41 145.00 Z" fill="#A371F7" stroke="#161B22" stroke-width="2" />
 <circle cx="615" cy="190" r="45" fill="#161B22" />
 <rect x="36.0" y="290.0" width="10" height="10" rx="2" fill="#2F81F7"><title>JSON: 1,267,492 lines changed</title></rect>
 <text x="52.0" y="300.0" fill="#C9D1D9" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11">JSON - 60%</text>
-<rect x="215.0" y="290.0" width="10" height="10" rx="2" fill="#F78166"><title>Python: 456,138 lines changed</title></rect>
+<rect x="215.0" y="290.0" width="10" height="10" rx="2" fill="#F78166"><title>Python: 454,762 lines changed</title></rect>
 <text x="231.0" y="300.0" fill="#C9D1D9" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11">Python - 22%</text>
-<rect x="36.0" y="305.0" width="10" height="10" rx="2" fill="#2EA043"><title>TypeScript: 171,028 lines changed</title></rect>
+<rect x="36.0" y="305.0" width="10" height="10" rx="2" fill="#2EA043"><title>TypeScript: 167,931 lines changed</title></rect>
 <text x="52.0" y="315.0" fill="#C9D1D9" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11">TypeScript - 8%</text>
 <rect x="215.0" y="305.0" width="10" height="10" rx="2" fill="#F85149"><title>C: 108,299 lines changed</title></rect>
 <text x="231.0" y="315.0" fill="#C9D1D9" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11">C - 5%</text>
 <rect x="36.0" y="320.0" width="10" height="10" rx="2" fill="#A371F7"><title>C/C++: 99,241 lines changed</title></rect>
 <text x="52.0" y="330.0" fill="#C9D1D9" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11">C++ - 5%</text>
-<rect x="436.0" y="290.0" width="10" height="10" rx="2" fill="#2F81F7"><title>Private repositories: 2,187,457 lines changed</title></rect>
+<rect x="436.0" y="290.0" width="10" height="10" rx="2" fill="#2F81F7"><title>Private repositories: 2,182,728 lines changed</title></rect>
 <text x="452.0" y="300.0" fill="#C9D1D9" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11">Private repos - 97%</text>
 <rect x="615.0" y="290.0" width="10" height="10" rx="2" fill="#F78166"><title>Zerius7733/tictac-techjam: 35,545 lines changed</title></rect>
 <text x="631.0" y="300.0" fill="#C9D1D9" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11">tictac-techjam - 2%</text>
@@ -44,14 +44,14 @@
 <text x="631.0" y="315.0" fill="#C9D1D9" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11">AWS-Cockroach... - 1%</text>
 <rect x="436.0" y="320.0" width="10" height="10" rx="2" fill="#A371F7"><title>jeanetteong/dietbet: 4,711 lines changed</title></rect>
 <text x="452.0" y="330.0" fill="#C9D1D9" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11">dietbet - 0%</text>
-<text x="907" y="111" text-anchor="middle" fill="#2EA043" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="20" font-weight="700">+2,037,401</text>
+<text x="907" y="111" text-anchor="middle" fill="#2EA043" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="20" font-weight="700">+2,034,070</text>
 <text x="907" y="133" text-anchor="middle" fill="#2EA043" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14">LOC Additions</text>
-<text x="1092" y="111" text-anchor="middle" fill="#F85149" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="20" font-weight="700">-224,955</text>
+<text x="1092" y="111" text-anchor="middle" fill="#F85149" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="20" font-weight="700">-223,557</text>
 <text x="1092" y="133" text-anchor="middle" fill="#F85149" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14">LOC Deletions</text>
-<text x="907" y="257" text-anchor="middle" fill="#2EA043" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="20" font-weight="700">90 <tspan fill="#8B949E">/</tspan> <tspan fill="#F85149">10</tspan></text>
+<text x="907" y="257" text-anchor="middle" fill="#2EA043" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="20" font-weight="700">88 <tspan fill="#8B949E">/</tspan> <tspan fill="#F85149">10</tspan></text>
 <text x="907" y="280" text-anchor="middle" fill="#8B949E" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14">Typical Commit</text>
-<text x="1092" y="257" text-anchor="middle" fill="#F0F6FC" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="20" font-weight="700">12569</text>
+<text x="1092" y="257" text-anchor="middle" fill="#F0F6FC" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="20" font-weight="700">12542</text>
 <text x="1092" y="280" text-anchor="middle" fill="#8B949E" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14">Lines Changed / Day</text>
 <text x="28" y="373" fill="#8B949E" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12">Based on authenticated GitHub commit file statistics across accessible repositories</text>
-<text x="1170" y="373" text-anchor="end" fill="#8B949E" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12">676 commits | 80 active days</text>
+<text x="1170" y="373" text-anchor="end" fill="#8B949E" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12">665 commits | 79 active days</text>
 </svg>
