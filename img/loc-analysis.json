@@ -1,6 +1,6 @@
 {
   "owner": "Zerius7733",
-  "generated_at_sgt": "2026-12-19T12:52:58.750721+08:00",
+  "generated_at_sgt": "2026-12-20T12:42:07.506773+08:00",
   "repository_scope": "owner,collaborator,organization_member",
   "source": "GitHub REST commit file statistics",
   "windows": {
@@ -32,13 +32,13 @@
     },
     "90": {
       "window_days": 90,
-      "commit_count": 98,
-      "active_days": 23,
-      "additions": 1531801,
+      "commit_count": 97,
+      "active_days": 22,
+      "additions": 1531800,
       "deletions": 132117,
-      "lines_changed": 1663918,
+      "lines_changed": 1663917,
       "lines_changed_per_day": 18488,
-      "typical_commit_additions": 94,
+      "typical_commit_additions": 96,
       "typical_commit_deletions": 2,
       "languages": [
         {
@@ -69,7 +69,7 @@
         },
         {
           "name": "Zerius7733/Email-Generator-Extension",
-          "lines": 157
+          "lines": 156
         },
         {
           "name": "Zerius7733/Zerius7733",
@@ -79,12 +79,12 @@
     },
     "180": {
       "window_days": 180,
-      "commit_count": 665,
-      "active_days": 79,
-      "additions": 2034070,
-      "deletions": 223557,
-      "lines_changed": 2257627,
-      "lines_changed_per_day": 12542,
+      "commit_count": 661,
+      "active_days": 78,
+      "additions": 2032171,
+      "deletions": 223462,
+      "lines_changed": 2255633,
+      "lines_changed_per_day": 12531,
       "typical_commit_additions": 88,
       "typical_commit_deletions": 10,
       "languages": [
@@ -94,11 +94,11 @@
         },
         {
           "name": "Python",
-          "lines": 454762
+          "lines": 453990
         },
         {
           "name": "TypeScript",
-          "lines": 167931
+          "lines": 166786
         },
         {
           "name": "C",
@@ -112,7 +112,7 @@
       "repositories": [
         {
           "name": "Private repositories",
-          "lines": 2182728
+          "lines": 2180734
         },
         {
           "name": "Zerius7733/tictac-techjam",
