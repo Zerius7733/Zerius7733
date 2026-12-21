@@ -1,6 +1,6 @@
 {
   "owner": "Zerius7733",
-  "generated_at_sgt": "2026-12-20T12:42:07.506773+08:00",
+  "generated_at_sgt": "2026-12-21T13:11:46.627787+08:00",
   "repository_scope": "owner,collaborator,organization_member",
   "source": "GitHub REST commit file statistics",
   "windows": {
@@ -79,12 +79,12 @@
     },
     "180": {
       "window_days": 180,
-      "commit_count": 661,
-      "active_days": 78,
-      "additions": 2032171,
-      "deletions": 223462,
-      "lines_changed": 2255633,
-      "lines_changed_per_day": 12531,
+      "commit_count": 652,
+      "active_days": 77,
+      "additions": 2027921,
+      "deletions": 223028,
+      "lines_changed": 2250949,
+      "lines_changed_per_day": 12505,
       "typical_commit_additions": 88,
       "typical_commit_deletions": 10,
       "languages": [
@@ -94,11 +94,11 @@
         },
         {
           "name": "Python",
-          "lines": 453990
+          "lines": 452493
         },
         {
           "name": "TypeScript",
-          "lines": 166786
+          "lines": 163659
         },
         {
           "name": "C",
@@ -112,7 +112,7 @@
       "repositories": [
         {
           "name": "Private repositories",
-          "lines": 2180734
+          "lines": 2176050
         },
         {
           "name": "Zerius7733/tictac-techjam",
